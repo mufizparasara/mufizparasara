@@ -1,98 +1,136 @@
-# Hi, I'm Mufiz
+<!-- PROFILE HEADER -->
 
-### Aspiring Data Scientist | B.Tech Information Technology Student
+<h1 align="center">Hi, I'm Mufiz 👋</h1>
 
-I'm a third-year B.Tech Information Technology student interested in Data Science, Data Analytics, and Machine Learning.
+<h3 align="center">
+  Aspiring Data Scientist | B.Tech Information Technology Student
+</h3>
 
-I work with Python and SQL, and enjoy exploring how data can be transformed into meaningful insights. I'm continuously improving my technical skills through learning, experimentation, and practical projects.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Python+%7C+SQL+%7C+Data+Science;Turning+Data+Into+Insights;Learning+Today%2C+Building+Tomorrow" alt="Typing SVG" />
+</p>
 
-My goal is to build a career as a Data Scientist in India.
+<p align="center">
+  <a href="https://github.com/mufizparasara">
+    <img src="https://img.shields.io/badge/GitHub-mufizparasara-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/mufiz-parasara-3354b4455/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:mufizparasara.work@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-## About Me
+## 🔵 About Me
 
-- 🎓 Third-year B.Tech Information Technology student
-- 🐍 Intermediate Python programming
+I'm a third-year B.Tech Information Technology student passionate about **Python, SQL, and Data Science**.
+
+I enjoy working with data, discovering meaningful patterns, and exploring how technology can solve real-world problems.
+
+- 🎓 Third-year B.Tech IT student
+- 🐍 Intermediate Python programmer
 - 🗄️ Intermediate SQL
 - 📊 Interested in Data Science and Data Analytics
 - 🤖 Exploring Machine Learning
-- 🎯 Working towards becoming a Data Scientist
+- 🎯 Career goal: Data Scientist in India
 
 ---
 
-## Technical Skills
+## 🛠️ Tech Stack
 
-### Programming
-- Python
+### 💻 Programming Language
 
-### Database Management
-- MySQL
-- PostgreSQL
-- SQL
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-### Data Science & Analytics
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+### 🗄️ Database
 
-### Development Tools
-- Git
-- GitHub
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+</p>
+
+### 📊 Data Science & Analytics
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+</p>
+
+### ⚙️ Tools & Environment
+
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</p>
 
 ---
 
-## Currently Learning & Improving
+## 📚 Currently Learning
 
-- Data Cleaning and Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis and Probability
-- Data Visualization
-- Advanced SQL Queries
-- Machine Learning Algorithms
-- Model Evaluation and Optimization
+- 🔹 Data Cleaning and Data Preprocessing
+- 🔹 Exploratory Data Analysis (EDA)
+- 🔹 Statistics and Probability
+- 🔹 Advanced SQL Queries
+- 🔹 Data Visualization
+- 🔹 Machine Learning Algorithms
+- 🔹 Model Evaluation and Optimization
 
 ---
 
-## Learning Roadmap
+## 🎯 Learning Roadmap
 
 - [ ] Strengthen Python for Data Science
-- [ ] Improve SQL and database concepts
-- [ ] Practice data cleaning and manipulation
-- [ ] Develop strong statistical foundations
-- [ ] Perform Exploratory Data Analysis on real-world datasets
-- [ ] Build meaningful data visualization projects
+- [ ] Master SQL and database concepts
+- [ ] Practice data manipulation with Pandas
+- [ ] Improve statistical foundations
+- [ ] Perform real-world Exploratory Data Analysis
+- [ ] Build data visualization projects
 - [ ] Implement Machine Learning algorithms
 - [ ] Develop end-to-end Data Science projects
-- [ ] Build a professional Data Science portfolio
 
 ---
 
-## Projects
+## 🚀 Projects
 
-I'm currently developing my practical project portfolio.
+My practical project portfolio is currently under development.
 
-My focus is on building projects related to:
+I'm focusing on building projects in:
 
 - Python Programming
-- SQL and Database Analysis
+- SQL Database Analysis
 - Exploratory Data Analysis
 - Data Visualization
 - Machine Learning
 
-Completed projects will be added here as my portfolio grows.
+Completed projects will be featured here as my portfolio grows.
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
-- **GitHub:** [@mufizparasara](https://github.com/mufizparasara)
-- **LinkedIn:** [Mufiz Parasara](https://www.linkedin.com/in/mufiz-parasara-3354b4455/)
-- **Email:** [mufizparasara.work@gmail.com](mailto:mufizparasara.work@gmail.com)
+<p align="center">
+  <a href="https://github.com/mufizparasara">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/mufiz-parasara-3354b4455/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:mufizparasara.work@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-*Learning consistently. Building practically. Growing continuously.*
+<h3 align="center">
+  💡 Learning Consistently | Building Practically | Growing Continuously
+</h3>
