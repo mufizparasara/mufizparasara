@@ -51,7 +51,7 @@ I'm a third-year **B.Tech Information Technology** student with a strong interes
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,numpy,pandas,sklearn,jupyter,git,github&theme=dark" alt="Tech stack icons" />
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,sklearn,git,github&theme=dark" alt="Tech stack icons" />
 
 </div>
 
@@ -105,11 +105,6 @@ My portfolio is being built right now. Upcoming projects will cover **Python**, 
 ## 📈 GitHub Activity
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mufizparasara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mufizparasara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" alt="Top languages" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=mufizparasara&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub streak" />
 
