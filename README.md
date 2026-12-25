@@ -1,50 +1,67 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mufiz%20Parasara&fontSize=52&fontColor=ffffff&animation=fadeIn" width="100%" alt="Mufiz Parasara" />
+# Mufiz Parasara
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=B.Tech+IT+Student+from+Rajkot%2C+India;Future+Applied+AI+Engineer;Learning+in+public%2C+one+commit+at+a+time" alt="Typing introduction" />
+**Aspiring Data Scientist · B.Tech Information Technology (3rd Year)**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/mufiz-parasara-3354b4455)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mufizparasara.work@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mufizhere)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/mufiz-parasara-3354b4455/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mufizparasara.work@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/mufizparasara?tab=repositories)
 
 </div>
 
-## 👋 About Me
+---
 
-B.Tech IT Student | Learning Python, SQL & Data Analytics | Exploring Machine Learning and building practical projects.
+## About Me
 
-```python
-class MufizParasara:
-    role      = "B.Tech IT Student"
-    location  = "Rajkot, Gujarat, India"
-    goal      = "Applied AI Engineer"
-    learning  = ["Python", "SQL", "Data Analytics"]
-    exploring = ["Machine Learning"]
-```
+I am a third-year B.Tech Information Technology student building a career in **Data Science**. I enjoy working with data, identifying meaningful patterns and turning raw information into actionable insights.
 
-## 📌 What I'm Working On
+I am currently strengthening my foundations in **Python and SQL** while exploring data analysis, statistics and machine learning. I learn by building, solving problems and steadily improving my technical skills.
 
-### 🐍 python-programming-journey
-My structured Python learning journey covering Python fundamentals, programming concepts, practical exercises, and problem-solving.
+**Career goal:** To build a career as a Data Scientist in India.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+## Technical Skills
 
-## 🛠️ Skills I'm Building
+| Category | Technologies |
+| :-- | :-- |
+| **Language** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) Intermediate |
+| **Query Language** | ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) Intermediate |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Data & ML** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
+| **Tools** | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Data Analytics](https://img.shields.io/badge/Data_Analytics-0F766E?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7C3AED?style=for-the-badge)
+## Currently Learning
 
-## 🤝 Let's Connect
+- **Programming and data foundations:** Python, advanced SQL, data manipulation, statistics and probability
+- **Analysis and visualization:** Data cleaning, exploratory data analysis (EDA), Pandas, NumPy, Matplotlib, Seaborn
+- **Machine learning:** Fundamentals, supervised and unsupervised learning, model evaluation
 
-I'm happy to talk about Python, data and AI, and to learn from people further along the path.
+## Roadmap
+
+| Stage | Focus |
+| :-- | :-- |
+| **Now** | Python, SQL, statistics and data analysis fundamentals |
+| **Next** | Practical EDA, data visualization and machine learning algorithms |
+| **Long term** | End-to-end Data Science projects and industry-ready skills |
+
+## Projects
+
+I am building my Data Science portfolio. Upcoming projects will focus on:
+
+- **Python:** Programming solutions and data manipulation
+- **SQL:** Database management and real-world data analysis
+- **Exploratory Data Analysis:** Patterns, trends and relationships in datasets
+- **Data Visualization:** Communicating insights clearly
+- **Machine Learning:** Developing and evaluating predictive models
+
+## GitHub Activity
 
 <div align="center">
 
-⭐ *Small steps every day. Follow along as this profile grows.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="" />
+![GitHub streak](https://streak-stats.demolab.com?user=mufizparasara&theme=tokyonight&hide_border=true)
 
 </div>
+
+## Let's Connect
+
+I am open to connecting with people in **Data Science, Data Analytics, Python and Machine Learning** for knowledge sharing, learning opportunities and collaborative projects.
